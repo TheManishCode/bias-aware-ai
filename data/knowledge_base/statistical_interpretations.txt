@@ -1,0 +1,7 @@
+- A large difference in positive outcome rates between groups may indicate potential bias.
+- A disparity above a chosen threshold can suggest unequal treatment.
+- Unequal error rates across groups indicate a fairness problem.
+- Persistent performance gaps across groups may signal systemic bias.
+- A disparity can reflect bias, prevalence differences, or both.
+- Small groups can show unstable disparity estimates because variance is high.
+- Confidence intervals help distinguish real gaps from noise.

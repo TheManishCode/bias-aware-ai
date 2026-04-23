@@ -1,0 +1,7 @@
+- Reweight examples when minority groups are underrepresented in training.
+- Remove or weaken proxy features that encode sensitive attributes indirectly.
+- Calibrate thresholds when score distributions differ across groups.
+- Use counterfactual augmentation to test protected-attribute swaps.
+- Audit repeatedly after deployment because fairness can drift over time.
+- Route low-confidence or high-stakes cases to human review.
+- Combine data repair, model constraints, and monitoring because no single fix covers all bias sources.

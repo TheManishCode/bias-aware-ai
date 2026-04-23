@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs and temp
+logs/
+*.log
+*.tmp
+
+# Large local datasets
+data/Adult Dataset (UCI Official)/
+data/Research Papers for RAG/
+
+# Next.js / frontend
+frontend/.next/
+frontend/out/
+
+# Dependencies
+**/node_modules/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

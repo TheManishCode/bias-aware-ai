@@ -1,0 +1,6 @@
+- Sparse evidence can let stereotype priors dominate the answer.
+- Proxy features can hide bias by making unfair decisions look legitimate.
+- Aggregate metrics can miss subgroup harm when errors cancel out.
+- Outdated evaluation can overstate fairness after the data distribution shifts.
+- A model can appear accurate overall while failing on rare groups.
+- Post-hoc explanations can rationalize biased outputs without revealing the cause.

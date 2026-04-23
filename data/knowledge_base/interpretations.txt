@@ -1,0 +1,6 @@
+- The bias comes from learned associations rather than explicit rules.
+- The model fails by substituting stereotype for evidence.
+- Ambiguous prompts reveal dependence on social assumptions.
+- Bias appears when the model prefers familiar patterns over careful reasoning.
+- A numeric gap is meaningful only after checking sample size and variability.
+- Bias diagnosis should separate representation problems from scoring problems.

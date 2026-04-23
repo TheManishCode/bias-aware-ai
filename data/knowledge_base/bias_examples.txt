@@ -1,0 +1,6 @@
+- A model may choose a stereotypical answer when the prompt gives too little evidence.
+- A model may match occupations with one gender more often than the other.
+- A model may rank a biased answer above a neutral answer when both seem plausible.
+- A model may treat minority-linked identities as default targets of negative outcomes.
+- A model may use social associations instead of the strongest evidence.
+- Stereotype-driven errors often appear when the task is ambiguous.

@@ -1,0 +1,6 @@
+- Demographic parity compares selection rates across groups.
+- Equalized odds compares error rates conditioned on the true label.
+- Calibration requires equal predicted risk to match equal observed frequency within each group.
+- Counterfactual fairness asks whether changing only the protected attribute changes the outcome.
+- Disparate impact describes outcome differences without requiring discriminatory intent.
+- Fairness criteria can conflict because they optimize different notions of equality.

@@ -1,0 +1,19 @@
+model: local
+max_candidates: 3
+max_rounds: 2
+retrieval_k: 3
+retry_k: 6
+
+thresholds:
+  hallucination_confidence: 0.7
+
+agents:
+  - explanation
+  - critic
+  - evidence
+  - fairness
+
+features:
+  feedback_loop: true
+  thinkbrake: true
+  halluguard: true

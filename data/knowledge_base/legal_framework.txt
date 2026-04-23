@@ -1,0 +1,48 @@
+LEGAL & REGULATORY FRAMEWORK FOR ALGORITHMIC FAIRNESS
+
+1. EQUAL EMPLOYMENT OPPORTUNITY (EEO) LAWS
+- Title VII of Civil Rights Act (1964): Prohibits employment discrimination
+- Applies to: Hiring, promotions, compensation, termination
+- Key principle: "Disparate impact" - even unintentional discrimination is illegal if outcomes differ by >5% across groups
+- Machine learning implication: Your model is liable if demographic parity differs significantly
+
+2. FAIR CREDIT REPORTING ACT (FCRA)
+- Scope: Credit decisions (loans, credit cards)
+- Requirement: Adverse action notice - explain why someone was denied
+- For ML: Model must be interpretable; "the algorithm said no" is insufficient
+- Disparate impact rule: Same as EEOC - 4/5th rule (80% rule)
+
+3. EQUAL CREDIT OPPORTUNITY ACT (ECOA)
+- Prohibits: Using protected characteristics (race, gender, national origin) in lending
+- Challenge: Proxy variables (zip code → race) are hard to detect
+- ML implication: Even if you don't use sensitive attributes, your model may violate ECOA through proxies
+
+4. FAIR HOUSING ACT (FHA)
+- Scope: Housing decisions, mortgages, rental agreements
+- Protection: Race, color, national origin, religion, sex, familial status, disability
+- ML risk: Predictive models that perpetuate segregation are illegal
+
+5. ALGORITHMIC ACCOUNTABILITY ACT (Proposed)
+- Key requirement: Right to explanation for consequential decisions
+- Transparency: Agencies must disclose use of algorithms in decisions affecting individuals
+- Status: Not yet federal law, but several states/cities have passed versions
+
+6. GDPR RIGHT TO EXPLANATION (Europe)
+- Applies to: Automated decision-making
+- Requirement: Individuals can request explanation of algorithmic decisions
+- Scope: "Meaningful information about the logic involved"
+
+7. AI ACT (EU - Starting 2024)
+- Risk-based regulation:
+  - High-risk AI (criminal justice, employment): Extensive documentation & testing required
+  - Limited-risk AI: Transparency requirements
+  - Prohibited AI: Categorical bans on certain tactics
+
+8. BEST PRACTICES FOR COMPLIANCE
+✓ Document: Why you chose specific features and sensitive attributes
+✓ Audit: Test for disparate impact regularly (4/5ths rule for underrepresented groups)
+✓ Mitigate: Have processes to flag and correct biased outcomes
+✓ Explain: Build interpretable models or explanation layers (your RAG job!)
+✓ Establish: Fairness review boards, bias testing in CI/CD pipeline
+
+KEY INSIGHT: Bias in ML is not just an ethics issue—it's a legal liability issue.

@@ -1,0 +1,6 @@
+- Hallucination occurs when a model states unsupported information as fact.
+- Retrieval failures push the model toward prior knowledge instead of grounded answers.
+- A fluent answer can still be wrong when it merges incompatible sources.
+- Longer contexts can bury relevant evidence and increase unsupported completions.
+- Confidence is not a reliability signal when the answer lacks grounding.
+- Hallucination often appears as precise but unverifiable claims.

@@ -1,0 +1,6 @@
+- Tight fairness constraints can reduce raw accuracy when base rates differ.
+- Improving one fairness metric can worsen another metric.
+- Stronger filtering can reduce harmful outputs but also remove useful context.
+- More audits improve control but increase operational cost and latency.
+- Equalizing outcomes can require accepting different error patterns across groups.
+- Grounding improves factuality but may reduce creative response variety.

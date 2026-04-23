@@ -1,0 +1,7 @@
+- When context is weak, models may rely on stereotypes.
+- When evidence is incomplete, models may choose the most familiar social pattern.
+- When training data is skewed, minority groups can receive weaker predictions.
+- When a proxy leaks sensitive information, bias can remain after explicit removal.
+- When labels reflect historical inequity, the model can learn that inequity as truth.
+- When evaluation data is narrow, the model may look fair while failing on unseen groups.
+- When plausibility is rewarded more than evidence, stereotypes can outrank facts.

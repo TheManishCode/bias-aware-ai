@@ -1,0 +1,7 @@
+- Fairness requires avoiding unjustified disparities across groups.
+- Transparency requires outputs and limitations to be understandable.
+- Accountability requires clear ownership of model behavior and corrections.
+- Contestability requires affected users to challenge decisions.
+- Stewardship requires continuous monitoring after deployment.
+- Proportionality requires stronger controls for higher-stakes decisions.
+- Privacy requires limiting unnecessary exposure of personal data.
